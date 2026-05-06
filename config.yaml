@@ -1,0 +1,12 @@
+proto:
+  video_processor:
+    host: "video-processor-service"
+    port: 50051
+
+api_gateway:
+  host: "0.0.0.0"
+  port: 8000
+
+processing:
+  output_format: "mp3"
+  max_file_size_mb: 500
